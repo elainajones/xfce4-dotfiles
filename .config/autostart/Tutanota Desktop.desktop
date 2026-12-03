@@ -1,0 +1,13 @@
+[Desktop Entry]
+Encoding=UTF-8
+Version=0.9.4
+Type=Application
+Name=Tutanota Desktop
+Comment=The desktop client for Tutanota, the secure e-mail service.
+Exec="/home/elaina/Applications/tutanota-desktop-linux.AppImage" %U
+OnlyShowIn=XFCE;
+RunHook=0
+StartupNotify=false
+Terminal=false
+Hidden=true
+

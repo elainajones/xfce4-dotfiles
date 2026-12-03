@@ -1,0 +1,11 @@
+[Desktop Entry]
+NoDisplay=true
+Version=1.0
+Encoding=UTF-8
+Type=X-XFCE-Helper
+X-XFCE-Category=MailReader
+X-XFCE-CommandsWithParameter=/home/elaina/Applications/tutanota-desktop-linux.AppImage "%s"
+Icon=tutanota-desktop-linux.AppImage
+Name=tutanota-desktop-linux.AppImage
+X-XFCE-Commands=/home/elaina/Applications/tutanota-desktop-linux.AppImage
+

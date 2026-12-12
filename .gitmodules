@@ -1,0 +1,3 @@
+[submodule ".local/share/icons"]
+	path = .local/share/icons
+	url = https://github.com/cbrnix/Newaita.git

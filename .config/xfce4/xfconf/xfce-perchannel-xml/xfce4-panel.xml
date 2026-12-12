@@ -46,24 +46,22 @@
       <property name="position-locked" type="bool" value="true"/>
       <property name="size" type="uint" value="52"/>
       <property name="plugin-ids" type="array">
-        <value type="int" value="15"/>
         <value type="int" value="20"/>
         <value type="int" value="30"/>
         <value type="int" value="16"/>
         <value type="int" value="17"/>
         <value type="int" value="27"/>
         <value type="int" value="21"/>
-        <value type="int" value="19"/>
-        <value type="int" value="7"/>
+        <value type="int" value="34"/>
+        <value type="int" value="35"/>
         <value type="int" value="31"/>
-        <value type="int" value="32"/>
-        <value type="int" value="33"/>
-        <value type="int" value="23"/>
+        <value type="int" value="36"/>
         <value type="int" value="18"/>
         <value type="int" value="22"/>
         <value type="int" value="28"/>
         <value type="int" value="25"/>
         <value type="int" value="24"/>
+        <value type="int" value="15"/>
       </property>
       <property name="length-adjust" type="bool" value="true"/>
       <property name="nrows" type="uint" value="1"/>
@@ -144,450 +142,6 @@
     <property name="plugin-21" type="string" value="separator"/>
     <property name="plugin-6" type="string" value="battery"/>
     <property name="plugin-26" type="string" value="systray">
-      <property name="known-legacy-items" type="array">
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (97%)"/>
-        <value type="string" value="requesting a wi-fi network address for “mocha-home”…"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (93%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (74%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (75%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (88%)"/>
-        <value type="string" value="blueman-tray"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (76%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (77%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (67%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (96%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (90%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (86%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (84%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (91%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (88%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (87%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (73%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (70%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (89%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (85%)"/>
-        <value type="string" value="notification-daemon"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (92%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (70%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (95%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (100%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (95%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (71%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (82%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (92%)"/>
-        <value type="string" value="user authentication required for wi-fi network “icn-lba”…"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (77%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (72%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (57%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (66%)"/>
-        <value type="string" value="wi-fi network connection “insomnia coffee company 3” active: insomnia coffee company (29%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (78%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (69%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (83%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (73%)"/>
-        <value type="string" value="redshift-gtk"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (87%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (84%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (79%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (75%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (80%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (69%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (74%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (81%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (86%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (68%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (83%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (72%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (76%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (79%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (63%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (85%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (81%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home” active: mocha-home (80%)"/>
-        <value type="string" value="wi-fi network connection “mocha-home-5g” active: mocha-home-5g (71%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (81%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (61%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (53%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (50%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (83%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (80%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (58%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (66%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (64%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (78%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (55%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (79%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (77%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (76%)"/>
-        <value type="string" value="wi-fi network connection “mocha_home” active: mocha_home (69%)"/>
-        <value type="string" value="wi-fi network connection “mocha_home_2” active: mocha_home_2 (71%)"/>
-        <value type="string" value="wi-fi network connection “mocha_home_2” active: mocha_home_2 (70%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (59%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (69%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (67%)"/>
-        <value type="string" value="wi-fi network connection “bfw 1” active: bfw (73%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (75%)"/>
-        <value type="string" value="wi-fi network connection “bfw 1” active: bfw (84%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (56%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (88%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (93%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (86%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (72%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (73%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (63%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (62%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (71%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (57%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (65%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (68%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (70%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (52%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912 1” active: frontier0912 (74%)"/>
-        <value type="string" value="wi-fi network connection “the 5ghz frog zone” active: the 5ghz frog zone (75%)"/>
-        <value type="string" value="wi-fi network connection “the 5ghz frog zone” active: the 5ghz frog zone (69%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (74%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (75%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (69%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (56%)"/>
-        <value type="string" value="wi-fi network connection “bfw 1” active: bfw (83%)"/>
-        <value type="string" value="wi-fi network connection “insomnia coffee company 4” active: insomnia coffee company (56%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (82%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (84%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (81%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (73%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (94%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (89%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (85%)"/>
-        <value type="string" value="wi-fi network connection “insomnia coffee company 4” active: insomnia coffee company (63%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (86%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (66%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (71%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (65%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (76%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (58%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (59%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (61%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (67%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (49%)"/>
-        <value type="string" value="remmina"/>
-        <value type="string" value="wi-fi network connection “bfw 1” active: bfw (78%)"/>
-        <value type="string" value="wi-fi network connection “bfw 1” active: bfw (80%)"/>
-        <value type="string" value="wi-fi network connection “bfw 1” active: bfw (85%)"/>
-        <value type="string" value="wi-fi network connection “bfw 1” active: bfw (81%)"/>
-        <value type="string" value="wi-fi network connection “bfw 1” active: bfw (77%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (77%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (93%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (68%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (63%)"/>
-        <value type="string" value="wi-fi network connection “booster” active: booster (88%)"/>
-        <value type="string" value="wi-fi network connection “lanmine_5ghz_1” active: lanmine_5ghz_1 (65%)"/>
-        <value type="string" value="wi-fi network connection “lanmine” active: lanmine (78%)"/>
-        <value type="string" value="wi-fi network connection “lanmine_5ghz_0” active: lanmine_5ghz_0 (78%)"/>
-        <value type="string" value="wi-fi network connection “brent house” active: brent house (67%)"/>
-        <value type="string" value="wi-fi network connection “brent house” active: brent house (62%)"/>
-        <value type="string" value="wi-fi network connection “lanmine_5g” active: lanmine_5g (94%)"/>
-        <value type="string" value="wi-fi network connection “insomnia coffee company 3” active: insomnia coffee company (77%)"/>
-        <value type="string" value="configuring wi-fi network connection “brent house”…"/>
-        <value type="string" value="wi-fi network connection “lanmine_5g” active: lanmine_5g (89%)"/>
-        <value type="string" value="wi-fi network connection “lanmine_5g” active: lanmine_5g (76%)"/>
-        <value type="string" value="wi-fi network connection “lanmine_5g” active: lanmine_5g (85%)"/>
-        <value type="string" value="wi-fi network connection “lanmine_5g” active: lanmine_5g (68%)"/>
-        <value type="string" value="wi-fi network connection “lanmine_5g” active: lanmine_5g (66%)"/>
-        <value type="string" value="wi-fi network connection “lanmine_5g” active: lanmine_5g (84%)"/>
-        <value type="string" value="wi-fi network connection “lanmine_5g” active: lanmine_5g (67%)"/>
-        <value type="string" value="wi-fi network connection “lanmine_5g” active: lanmine_5g (82%)"/>
-        <value type="string" value="wi-fi network connection “lanmine_5g” active: lanmine_5g (80%)"/>
-        <value type="string" value="wi-fi network connection “lanmine” active: lanmine (94%)"/>
-        <value type="string" value="wi-fi network connection “lanmine” active: lanmine (83%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (92%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (99%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (82%)"/>
-        <value type="string" value="wi-fi network connection “insomnia coffee company 4” active: insomnia coffee company (36%)"/>
-        <value type="string" value="mobile broadband connection “us mobile us mobile” active: (19%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (86%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (84%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (89%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (90%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (76%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (91%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (85%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (69%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (87%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (83%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (77%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (88%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (80%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (75%)"/>
-        <value type="string" value="wi-fi network connection “lg_speaker_s80qy_5244.l078,” active: lg_speaker_s80qy_5244.l078, (47%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (72%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (67%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (73%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (79%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (71%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (81%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (65%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (78%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (74%)"/>
-        <value type="string" value="wi-fi network connection “always ready 2” active: always ready (70%)"/>
-        <value type="string" value="blueman"/>
-        <value type="string" value="wi-fi network connection “insomnia coffee company 2” active: insomnia coffee company (61%)"/>
-        <value type="string" value="wi-fi network connection “avaroasteriaguest” active: avaroasteriaguest (77%)"/>
-        <value type="string" value="wi-fi network connection “thefrogcar” active: thefrogcar (100%)"/>
-        <value type="string" value="wi-fi network connection “oxxx||=========&gt;” active: oxxx||=========&gt; (72%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (76%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912” active: frontier0912 (62%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (57%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912” active: frontier0912 (73%)"/>
-        <value type="string" value="wi-fi network connection “oxxx||=========&gt;” active: oxxx||=========&gt; (76%)"/>
-        <value type="string" value="wi-fi network connection “oxxx||=========&gt;” active: oxxx||=========&gt; (80%)"/>
-        <value type="string" value="wi-fi network connection “oxxx||=========&gt;” active: oxxx||=========&gt; (78%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912” active: frontier0912 (75%)"/>
-        <value type="string" value="wi-fi network connection “caffe umbria public” active: caffe umbria public (67%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (60%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (75%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912” active: frontier0912 (67%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912” active: frontier0912 (61%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912” active: frontier0912 (63%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912” active: frontier0912 (68%)"/>
-        <value type="string" value="wi-fi network connection “guest” active: guest (53%)"/>
-        <value type="string" value="wi-fi network connection “pearl west 2.4g-guest” active: pearl west 2.4g-guest (59%)"/>
-        <value type="string" value="requesting an ethernet network address for “wired connection 2”…"/>
-        <value type="string" value="wi-fi network connection “frontier0912” active: frontier0912 (74%)"/>
-        <value type="string" value="wi-fi network connection “flypdx” active: flypdx (71%)"/>
-        <value type="string" value="wi-fi network connection “marriottbonvoy” active: marriottbonvoy (50%)"/>
-        <value type="string" value="wi-fi network connection “bfw” active: bfw (85%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (42%)"/>
-        <value type="string" value="wi-fi network connection “bfw” active: bfw (77%)"/>
-        <value type="string" value="wi-fi network connection “marriottbonvoy” active: marriottbonvoy (45%)"/>
-        <value type="string" value="wi-fi network connection “marriottbonvoy” active: marriottbonvoy (49%)"/>
-        <value type="string" value="wi-fi network connection “bfw” active: bfw (83%)"/>
-        <value type="string" value="wi-fi network connection “bfw” active: bfw (82%)"/>
-        <value type="string" value="wi-fi network connection “flypdx” active: flypdx (58%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (76%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (72%)"/>
-        <value type="string" value="wi-fi network connection “oxxx||=========&gt;” active: oxxx||=========&gt; (63%)"/>
-        <value type="string" value="wi-fi network connection “oxxx||=========&gt;” active: oxxx||=========&gt; (74%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912” active: frontier0912 (58%)"/>
-        <value type="string" value="wi-fi network connection “oxxx||=========&gt;” active: oxxx||=========&gt; (68%)"/>
-        <value type="string" value="wi-fi network connection “oxxx||=========&gt;” active: oxxx||=========&gt; (61%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (62%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (59%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912” active: frontier0912 (70%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (35%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (33%)"/>
-        <value type="string" value="wi-fi network connection “jellyfish” active: jellyfish (98%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (77%)"/>
-        <value type="string" value="requesting a wi-fi network address for “starbucks wifi”…"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (74%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912” active: frontier0912 (72%)"/>
-        <value type="string" value="wi-fi network connection “frontier0912” active: frontier0912 (71%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (56%)"/>
-        <value type="string" value="wi-fi network connection “guest” active: guest (56%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (55%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (56%)"/>
-        <value type="string" value="wi-fi network connection “ava roasteria - guest” active: ava roasteria - guest (61%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (40%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (71%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (67%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (32%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (53%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (49%)"/>
-        <value type="string" value="wi-fi network connection “guest” active: guest (65%)"/>
-        <value type="string" value="wi-fi network connection “guest” active: guest (69%)"/>
-        <value type="string" value="wi-fi network connection “guest” active: guest (62%)"/>
-        <value type="string" value="wi-fi network connection “oxxx||=========&gt;” active: oxxx||=========&gt; (67%)"/>
-        <value type="string" value="wi-fi network connection “oxxx||=========&gt;” active: oxxx||=========&gt; (66%)"/>
-        <value type="string" value="wi-fi network connection “oxxx||=========&gt;” active: oxxx||=========&gt; (71%)"/>
-        <value type="string" value="wi-fi network connection “insomnia coffee company 1” active: insomnia coffee company (72%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (85%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (63%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (88%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (84%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (43%)"/>
-        <value type="string" value="configuring wi-fi network connection “xfinitywifi”…"/>
-        <value type="string" value="wi-fi network connection “oxxx||=========&gt;” active: oxxx||=========&gt; (73%)"/>
-        <value type="string" value="wi-fi network connection “oxxx||=========&gt;” active: oxxx||=========&gt; (70%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (70%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (61%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (86%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (79%)"/>
-        <value type="string" value="wi-fi network connection “insomnia coffee company 1” active: insomnia coffee company (81%)"/>
-        <value type="string" value="wi-fi network connection “insomnia coffee company 1” active: insomnia coffee company (83%)"/>
-        <value type="string" value="wi-fi network connection “insomnia coffee company 1” active: insomnia coffee company (74%)"/>
-        <value type="string" value="wi-fi network connection “insomnia coffee company 1” active: insomnia coffee company (78%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (78%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (81%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (83%)"/>
-        <value type="string" value="wi-fi network connection “guest” active: guest (44%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (77%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (82%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (76%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (74%)"/>
-        <value type="string" value="wi-fi network connection “insomnia coffee company 1” active: insomnia coffee company (76%)"/>
-        <value type="string" value="wi-fi network connection “insomnia coffee company 1” active: insomnia coffee company (77%)"/>
-        <value type="string" value="wi-fi network connection “insomnia coffee company 1” active: insomnia coffee company (80%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (71%)"/>
-        <value type="string" value="wi-fi network connection “guest” active: guest (67%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (75%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (62%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (63%)"/>
-        <value type="string" value="wi-fi network connection “guest” active: guest (63%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (80%)"/>
-        <value type="string" value="wi-fi network connection “guest” active: guest (57%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (66%)"/>
-        <value type="string" value="wi-fi network connection “bluefin” active: bluefin (91%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (67%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (68%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (65%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (73%)"/>
-        <value type="string" value="wi-fi network connection “guest” active: guest (59%)"/>
-        <value type="string" value="wi-fi network connection “guest” active: guest (54%)"/>
-        <value type="string" value="wi-fi network connection “bluefin” active: bluefin (93%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (38%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (72%)"/>
-        <value type="string" value="wi-fi network connection “guest” active: guest (60%)"/>
-        <value type="string" value="wi-fi network connection “guest” active: guest (58%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (70%)"/>
-        <value type="string" value="wi-fi network connection “always ready 1” active: always ready (69%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (69%)"/>
-        <value type="string" value="wi-fi network connection “guest 1” active: guest (61%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest 1” active: flexential-guest (74%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest 1” active: flexential-guest (62%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest 1” active: flexential-guest (63%)"/>
-        <value type="string" value="wi-fi network connection “always ready” active: always ready (72%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest 1” active: flexential-guest (78%)"/>
-        <value type="string" value="wi-fi network connection “always ready” active: always ready (70%)"/>
-        <value type="string" value="wi-fi network connection “always ready” active: always ready (71%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest 1” active: flexential-guest (77%)"/>
-        <value type="string" value="wi-fi network connection “always ready” active: always ready (73%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest 1” active: flexential-guest (76%)"/>
-        <value type="string" value="wi-fi network connection “always ready” active: always ready (69%)"/>
-        <value type="string" value="wi-fi network connection “always ready” active: always ready (67%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest 1” active: flexential-guest (75%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest 1” active: flexential-guest (79%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest 1” active: flexential-guest (80%)"/>
-        <value type="string" value="wi-fi network connection “always ready” active: always ready (75%)"/>
-        <value type="string" value="wi-fi network connection “bluefin 1” active: bluefin (85%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest 1” active: flexential-guest (60%)"/>
-        <value type="string" value="wi-fi network connection “always ready” active: always ready (74%)"/>
-        <value type="string" value="wi-fi network connection “always ready” active: always ready (66%)"/>
-        <value type="string" value="wi-fi network connection “bluefin 1” active: bluefin (98%)"/>
-        <value type="string" value="wi-fi network connection “always ready” active: always ready (68%)"/>
-        <value type="string" value="wi-fi network connection “always ready” active: always ready (79%)"/>
-        <value type="string" value="wi-fi network connection “always ready” active: always ready (80%)"/>
-        <value type="string" value="wi-fi network connection “always ready” active: always ready (63%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (36%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest” active: flexential-guest (82%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (37%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (46%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest” active: flexential-guest (79%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (54%)"/>
-        <value type="string" value="wi-fi network connection “bluefin” active: bluefin (88%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest” active: flexential-guest (58%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest” active: flexential-guest (53%)"/>
-        <value type="string" value="wi-fi network connection “bluefin” active: bluefin (100%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (53%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (65%)"/>
-        <value type="string" value="wi-fi network connection “case study ” active: case study  (78%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (54%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (90%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest” active: flexential-guest (56%)"/>
-        <value type="string" value="wi-fi network connection “guest” active: guest (66%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (47%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest” active: flexential-guest (75%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest” active: flexential-guest (70%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest” active: flexential-guest (60%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest” active: flexential-guest (81%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (48%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest” active: flexential-guest (68%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest” active: flexential-guest (78%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest” active: flexential-guest (67%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest” active: flexential-guest (66%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest” active: flexential-guest (77%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest” active: flexential-guest (74%)"/>
-        <value type="string" value="wi-fi network connection “flexential-guest” active: flexential-guest (71%)"/>
-        <value type="string" value="requesting a wi-fi network address for “xfinitywifi”…"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (34%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (51%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (58%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (45%)"/>
-        <value type="string" value="wi-fi network connection “xfinitywifi” active: xfinitywifi (41%)"/>
-        <value type="string" value="wi-fi network connection “starbucks wifi” active: starbucks wifi (77%)"/>
-        <value type="string" value="configuring wi-fi network connection “mr1100”…"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (65%)"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (83%)"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (60%)"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (73%)"/>
-        <value type="string" value="requesting an ethernet network address for “auto ethernet”…"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (83%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (52%)"/>
-        <value type="string" value="wi-fi network connection “wifidomus_guest” active: wifidomus_guest (78%)"/>
-        <value type="string" value="wi-fi network connection “amred-guest” active: amred-guest (71%)"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (81%)"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (87%)"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (85%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (55%)"/>
-        <value type="string" value="configuring wi-fi network connection “public-1e6”…"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (57%)"/>
-        <value type="string" value="wi-fi network connection “peets” active: peets (67%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (56%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (58%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (74%)"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (58%)"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (57%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (69%)"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (78%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (67%)"/>
-        <value type="string" value="configuring wi-fi network connection “customer pdxnissan 4”…"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (68%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (70%)"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (67%)"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (63%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (81%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (72%)"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (74%)"/>
-        <value type="string" value="ethernet network connection “wired connection 2” active"/>
-        <value type="string" value="ethernet network connection “wired connection 1” active"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (75%)"/>
-        <value type="string" value="wi-fi network connection “amred-guest” active: amred-guest (62%)"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (69%)"/>
-        <value type="string" value="xfce4-power-manager"/>
-        <value type="string" value="requesting a wi-fi network address for “mr1100”…"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (71%)"/>
-        <value type="string" value="user authentication required for wi-fi network “customer pdxnissan 4”…"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (72%)"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (70%)"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (82%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (60%)"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (76%)"/>
-        <value type="string" value="steam"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (75%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (59%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (63%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (62%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (61%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (66%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (91%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (89%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (80%)"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (68%)"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (77%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (73%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (65%)"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (80%)"/>
-        <value type="string" value="wi-fi network connection “the new frog zone” active: the new frog zone (71%)"/>
-        <value type="string" value="wi-fi network connection “mr1100” active: mr1100 (66%)"/>
-        <value type="string" value="no network connection"/>
-        <value type="string" value="ethernet network connection “auto ethernet” active"/>
-        <value type="string" value="aetherp2p"/>
-        <value type="string" value="zaap-steam"/>
-        <value type="string" value="nicotine+"/>
-        <value type="string" value="discord"/>
-        <value type="string" value="thunar"/>
-        <value type="string" value="tutanota-desktop"/>
-        <value type="string" value="network configurator"/>
-        <value type="string" value="networkmanager applet"/>
-      </property>
       <property name="known-items" type="array">
         <value type="string" value="discord_status_icon_1"/>
         <value type="string" value="redshift"/>
@@ -614,11 +168,6 @@
     </property>
     <property name="plugin-10" type="string" value="separator">
       <property name="style" type="uint" value="2"/>
-    </property>
-    <property name="plugin-19" type="string" value="launcher">
-      <property name="items" type="array">
-        <value type="string" value="16428384961.desktop"/>
-      </property>
     </property>
     <property name="plugin-20" type="string" value="launcher">
       <property name="items" type="array">
@@ -721,11 +270,6 @@
       </property>
     </property>
     <property name="plugin-28" type="string" value="cpufreq"/>
-    <property name="plugin-7" type="string" value="launcher">
-      <property name="items" type="array">
-        <value type="string" value="16637316311.desktop"/>
-      </property>
-    </property>
     <property name="plugin-30" type="string" value="launcher">
       <property name="items" type="array">
         <value type="string" value="16677827561.desktop"/>
@@ -745,21 +289,21 @@
         <property name="never-confirm-history-clear" type="bool" value="true"/>
       </property>
     </property>
-    <property name="plugin-32" type="string" value="launcher">
-      <property name="items" type="array">
-        <value type="string" value="17437030761.desktop"/>
-      </property>
-    </property>
-    <property name="plugin-33" type="string" value="launcher">
-      <property name="items" type="array">
-        <value type="string" value="17443217471.desktop"/>
-      </property>
-    </property>
-    <property name="plugin-23" type="string" value="launcher">
-      <property name="items" type="array">
-        <value type="string" value="17688192211.desktop"/>
-      </property>
-    </property>
     <property name="plugin-29" type="string" value="xfce4-clipman-plugin"/>
+    <property name="plugin-34" type="string" value="launcher">
+      <property name="items" type="array">
+        <value type="string" value="17970423541.desktop"/>
+      </property>
+    </property>
+    <property name="plugin-35" type="string" value="launcher">
+      <property name="items" type="array">
+        <value type="string" value="17970424072.desktop"/>
+      </property>
+    </property>
+    <property name="plugin-36" type="string" value="launcher">
+      <property name="items" type="array">
+        <value type="string" value="17970424223.desktop"/>
+      </property>
+    </property>
   </property>
 </channel>
